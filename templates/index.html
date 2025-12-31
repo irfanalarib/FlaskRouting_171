@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Halaman Input</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h2>INPUT DATA</h2>
+    <form method="POST">
+        <input type="text" name="input_nama" placeholder="Tulis nama di sini..." required>
+        <button type="submit">Kirim</button>
+    </form>
+</body>
+</html>
